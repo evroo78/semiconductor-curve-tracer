@@ -1,0 +1,8 @@
+* text=auto
+*.c text
+*.h text
+# CubeMX text files
+*.ioc text
+*.ld text
+# Assembler code
+*.s text
